@@ -27,10 +27,10 @@
    "ccy": "JPY",
    "shares": 54.8375,
    "cost_px": 24115.0,
-   "last_px": 23780.0,
-   "pl_pct": 5.21,
+   "last_px": 24275.0,
+   "pl_pct": 7.66,
    "weight_target_pct": 7.1,
-   "weight_now_pct": 7.5
+   "weight_now_pct": 7.62
   },
   {
    "name": "Kurita Water Industries",
@@ -40,10 +40,10 @@
    "ccy": "JPY",
    "shares": 106.0721,
    "cost_px": 9043.0,
-   "last_px": 5542.0,
-   "pl_pct": -34.62,
+   "last_px": 5753.0,
+   "pl_pct": -31.96,
    "weight_target_pct": 5.15,
-   "weight_now_pct": 3.38
+   "weight_now_pct": 3.49
   },
   {
    "name": "ABB Ltd",
@@ -53,10 +53,10 @@
    "ccy": "CHF",
    "shares": 93.2062,
    "cost_px": 79.86,
-   "last_px": 67.6,
-   "pl_pct": -14.55,
+   "last_px": 70.32,
+   "pl_pct": -11.23,
    "weight_target_pct": 8.01,
-   "weight_now_pct": 6.88
+   "weight_now_pct": 7.08
   },
   {
    "name": "Air Liquide",
@@ -66,10 +66,10 @@
    "ccy": "EUR",
    "shares": 59.2892,
    "cost_px": 175.58,
-   "last_px": 192.28,
-   "pl_pct": 9.51,
+   "last_px": 192.04,
+   "pl_pct": 9.37,
    "weight_target_pct": 10.41,
-   "weight_now_pct": 11.45
+   "weight_now_pct": 11.34
   },
   {
    "name": "American Tower",
@@ -79,10 +79,10 @@
    "ccy": "USD",
    "shares": 71.527,
    "cost_px": 164.65,
-   "last_px": 182.17,
-   "pl_pct": 16.25,
+   "last_px": 182.89,
+   "pl_pct": 17.11,
    "weight_target_pct": 10.32,
-   "weight_now_pct": 12.05
+   "weight_now_pct": 12.04
   },
   {
    "name": "Cadence Design Sys.",
@@ -92,10 +92,10 @@
    "ccy": "USD",
    "shares": 13.9168,
    "cost_px": 330.46,
-   "last_px": 312.13,
-   "pl_pct": -0.76,
+   "last_px": 307.1,
+   "pl_pct": -2.02,
    "weight_target_pct": 4.03,
-   "weight_now_pct": 4.02
+   "weight_now_pct": 3.93
   },
   {
    "name": "Iberdrola",
@@ -105,10 +105,10 @@
    "ccy": "EUR",
    "shares": 494.302,
    "cost_px": 21.06,
-   "last_px": 23.51,
-   "pl_pct": 11.63,
+   "last_px": 23.4,
+   "pl_pct": 11.11,
    "weight_target_pct": 10.41,
-   "weight_now_pct": 11.67
+   "weight_now_pct": 11.52
   },
   {
    "name": "Linde plc",
@@ -118,10 +118,10 @@
    "ccy": "USD",
    "shares": 23.4627,
    "cost_px": 506.32,
-   "last_px": 523.75,
-   "pl_pct": 8.68,
+   "last_px": 523.16,
+   "pl_pct": 8.94,
    "weight_target_pct": 10.41,
-   "weight_now_pct": 11.37
+   "weight_now_pct": 11.3
   },
   {
    "name": "Prysmian S.p.A.",
@@ -131,10 +131,10 @@
    "ccy": "EUR",
    "shares": 46.4711,
    "cost_px": 126.1,
-   "last_px": 105.45,
-   "pl_pct": -16.38,
+   "last_px": 107.5,
+   "pl_pct": -14.75,
    "weight_target_pct": 5.86,
-   "weight_now_pct": 4.92
+   "weight_now_pct": 4.98
   },
   {
    "name": "Schneider Electric",
@@ -144,10 +144,10 @@
    "ccy": "EUR",
    "shares": 21.8161,
    "cost_px": 265.4,
-   "last_px": 225.35,
-   "pl_pct": -15.09,
+   "last_px": 230.2,
+   "pl_pct": -13.26,
    "weight_target_pct": 5.79,
-   "weight_now_pct": 4.94
+   "weight_now_pct": 5.0
   },
   {
    "name": "Xylem",
@@ -157,26 +157,26 @@
    "ccy": "USD",
    "shares": 90.3214,
    "cost_px": 116.87,
-   "last_px": 97.91,
-   "pl_pct": -11.98,
+   "last_px": 98.14,
+   "pl_pct": -11.46,
    "weight_target_pct": 9.25,
-   "weight_now_pct": 8.18
+   "weight_now_pct": 8.16
   }
  ],
  "metrics": {
-  "perf_total_pct": -0.46,
-  "vol_ann_pct": 11.03,
-  "sharpe": -0.06,
+  "perf_total_pct": 0.36,
+  "vol_ann_pct": 11.02,
+  "sharpe": 0.14,
   "max_dd_pct": -6.25,
-  "var95_1w_pct": 2.56,
-  "nav_last": 99542.0
+  "var95_1w_pct": 2.55,
+  "nav_last": 100364.0
  },
  "monthly_pct": {
   "2026-08": -1.78,
   "2026-09": -0.33,
   "2026-10": -0.14,
   "2026-11": 2.33,
-  "2026-12": 0.32
+  "2026-12": 1.15
  },
  "nav_weekly": [
   [
@@ -257,26 +257,26 @@
   ],
   [
    "2026-12-04",
-   99542.0
+   100364.0
   ]
  ],
- "asof": "2026-12-02",
+ "asof": "2026-12-03",
  "construction_date": "2026-07-22",
  "backtest_2026": {
   "label": "Simulazione 2026 (backtest, dati reali)",
   "quant": {
    "stats": {
-    "cagr_pct": 15.81,
-    "sortino": 1.24,
-    "calmar": 1.53,
+    "cagr_pct": 16.9,
+    "sortino": 1.31,
+    "calmar": 1.64,
     "months_n": 12,
     "months_positive_pct": 58.0,
     "best_month_pct": 7.59,
     "worst_month_pct": -4.94,
     "var95_1m_hist_pct": 4.76,
     "cvar95_1m_hist_pct": 4.94,
-    "skew_monthly": -0.02,
-    "kurtosis_monthly": -0.61,
+    "skew_monthly": -0.09,
+    "kurtosis_monthly": -0.57,
     "rolling12_median_pct": null,
     "rolling12_min_pct": null,
     "rolling12_max_pct": null,
@@ -477,7 +477,7 @@
     ],
     [
      "2026-12-04",
-     -6.14
+     -5.28
     ]
    ],
    "max_dd_date": "2026-09-14",
@@ -494,8 +494,8 @@
      "m09": -0.08,
      "m10": -0.73,
      "m11": 2.16,
-     "m12": 0.3,
-     "tot": 14.46
+     "m12": 1.21,
+     "tot": 15.5
     }
    },
    "correlations": {
@@ -515,24 +515,24 @@
     "matrix": [
      [
       1.0,
-      0.27,
-      0.07,
+      0.28,
+      0.08,
       0.0,
       -0.07,
       0.03,
       -0.0,
       0.11,
       0.13,
-      0.04,
+      0.05,
       -0.07
      ],
      [
-      0.27,
+      0.28,
       1.0,
       0.25,
-      0.04,
+      0.03,
       -0.07,
-      0.09,
+      0.08,
       0.1,
       -0.04,
       0.16,
@@ -540,7 +540,7 @@
       -0.11
      ],
      [
-      0.07,
+      0.08,
       0.25,
       1.0,
       0.11,
@@ -550,11 +550,11 @@
       0.04,
       0.77,
       0.77,
-      0.05
+      0.06
      ],
      [
       0.0,
-      0.04,
+      0.03,
       0.11,
       1.0,
       0.11,
@@ -580,7 +580,7 @@
      ],
      [
       0.03,
-      0.09,
+      0.08,
       0.26,
       -0.1,
       -0.09,
@@ -602,7 +602,7 @@
       0.18,
       0.21,
       0.23,
-      0.08
+      0.07
      ],
      [
       0.11,
@@ -627,11 +627,11 @@
       0.21,
       0.02,
       1.0,
-      0.71,
+      0.72,
       0.08
      ],
      [
-      0.04,
+      0.05,
       0.17,
       0.77,
       0.11,
@@ -639,18 +639,18 @@
       0.3,
       0.23,
       -0.04,
-      0.71,
+      0.72,
       1.0,
       0.02
      ],
      [
       -0.07,
       -0.11,
-      0.05,
+      0.06,
       0.19,
       0.15,
       0.03,
-      0.08,
+      0.07,
       0.25,
       0.08,
       0.02,
@@ -659,12 +659,12 @@
     ]
    }
   },
-  "note": "Simulazione retrospettiva 01/01/2026→2026-12-02 con i pesi correnti e dati di mercato reali. NON è un track record: portafoglio costruito il 2026-07-22.",
+  "note": "Simulazione retrospettiva 01/01/2026→2026-12-03 con i pesi correnti e dati di mercato reali. NON è un track record: portafoglio costruito il 2026-07-22.",
   "metrics": {
-   "perf_total_pct": 14.46,
-   "vol_ann_pct": 11.91,
+   "perf_total_pct": 15.5,
+   "vol_ann_pct": 11.9,
    "max_dd_pct": -10.33,
-   "sharpe": 1.26
+   "sharpe": 1.33
   },
   "monthly_pct": {
    "2026-01": 3.39,
@@ -678,7 +678,7 @@
    "2026-09": -0.08,
    "2026-10": -0.73,
    "2026-11": 2.16,
-   "2026-12": 0.3
+   "2026-12": 1.21
   },
   "nav_weekly": [
    [
@@ -875,7 +875,7 @@
    ],
    [
     "2026-12-04",
-    114458.0
+    115501.0
    ]
   ]
  },

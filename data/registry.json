@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-02T00:20:41+00:00",
+ "generated": "2026-12-03T05:35:06+00:00",
  "portfolios": [
   {
    "portfolio": "wolf43",
    "label": "WOLF 43 — World to Come",
    "base_currency": "EUR",
    "status": "live",
-   "asof": "2026-12-01",
+   "asof": "2026-12-02",
    "metrics": {
-    "perf_total_pct": 18.46,
-    "vol_ann_pct": 27.63,
-    "sharpe": 0.79,
+    "perf_total_pct": 19.29,
+    "vol_ann_pct": 27.6,
+    "sharpe": 0.81,
     "max_dd_pct": -27.47,
-    "var95_1w_pct": 6.4,
-    "nav_last": 1184553.0
+    "var95_1w_pct": 6.39,
+    "nav_last": 1192943.0
    },
    "risk_level": "medio-alto",
    "etf_only": false,
@@ -24,14 +24,14 @@
    "label": "EgononAI Difensivo — Multi-Asset ETF",
    "base_currency": "EUR",
    "status": "live",
-   "asof": "2026-12-01",
+   "asof": "2026-12-02",
    "metrics": {
-    "perf_total_pct": -0.19,
-    "vol_ann_pct": 5.38,
-    "sharpe": -0.07,
+    "perf_total_pct": -0.29,
+    "vol_ann_pct": 5.35,
+    "sharpe": -0.12,
     "max_dd_pct": -3.46,
-    "var95_1w_pct": 1.25,
-    "nav_last": 99811.0
+    "var95_1w_pct": 1.24,
+    "nav_last": 99705.0
    },
    "risk_level": "basso",
    "etf_only": true,
@@ -47,7 +47,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 1.45
+    "perf_total_pct": 1.38
    }
   },
   {
@@ -55,14 +55,14 @@
    "label": "EgononAI Bilanciato — Quality Bottleneck",
    "base_currency": "EUR",
    "status": "live",
-   "asof": "2026-12-02",
+   "asof": "2026-12-03",
    "metrics": {
-    "perf_total_pct": -0.46,
-    "vol_ann_pct": 11.03,
-    "sharpe": -0.06,
+    "perf_total_pct": 0.36,
+    "vol_ann_pct": 11.02,
+    "sharpe": 0.14,
     "max_dd_pct": -6.25,
-    "var95_1w_pct": 2.56,
-    "nav_last": 99542.0
+    "var95_1w_pct": 2.55,
+    "nav_last": 100364.0
    },
    "risk_level": "medio",
    "etf_only": false,
@@ -78,7 +78,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 14.46
+    "perf_total_pct": 15.5
    }
   },
   {
@@ -86,14 +86,14 @@
    "label": "EgononAI Dinamico — High Conviction",
    "base_currency": "USD",
    "status": "live",
-   "asof": "2026-12-02",
+   "asof": "2026-12-03",
    "metrics": {
-    "perf_total_pct": -3.02,
-    "vol_ann_pct": 21.66,
-    "sharpe": -0.27,
+    "perf_total_pct": -2.5,
+    "vol_ann_pct": 21.61,
+    "sharpe": -0.2,
     "max_dd_pct": -14.62,
-    "var95_1w_pct": 5.02,
-    "nav_last": 96980.0
+    "var95_1w_pct": 5.01,
+    "nav_last": 97499.0
    },
    "risk_level": "alto",
    "etf_only": false,
@@ -109,7 +109,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 20.44
+    "perf_total_pct": 21.19
    }
   },
   {
@@ -117,14 +117,14 @@
    "label": "EgononAI Multi-Asset 100 — Profilo Istituzionale",
    "base_currency": "CHF",
    "status": "live",
-   "asof": "2026-12-01",
+   "asof": "2026-12-02",
    "metrics": {
-    "perf_total_pct": -1.9,
-    "vol_ann_pct": 10.07,
-    "sharpe": -0.46,
+    "perf_total_pct": -1.48,
+    "vol_ann_pct": 10.04,
+    "sharpe": -0.34,
     "max_dd_pct": -8.76,
     "var95_1w_pct": 2.33,
-    "nav_last": 98100.0
+    "nav_last": 98524.0
    },
    "risk_level": "istituzionale",
    "etf_only": false,
@@ -140,7 +140,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 0.42
+    "perf_total_pct": 0.89
    }
   },
   {
@@ -148,14 +148,14 @@
    "label": "VITA 5M — CHF-First Multipolare",
    "base_currency": "CHF",
    "status": "live",
-   "asof": "2026-12-01",
+   "asof": "2026-12-02",
    "metrics": {
-    "perf_total_pct": -5.82,
-    "vol_ann_pct": 20.44,
-    "sharpe": -0.69,
+    "perf_total_pct": -4.72,
+    "vol_ann_pct": 20.42,
+    "sharpe": -0.53,
     "max_dd_pct": -17.29,
-    "var95_1w_pct": 4.74,
-    "nav_last": 94177.0
+    "var95_1w_pct": 4.73,
+    "nav_last": 95279.0
    },
    "risk_level": "multipolare",
    "etf_only": true,
@@ -171,7 +171,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 0.5
+    "perf_total_pct": 1.74
    }
   }
  ],
