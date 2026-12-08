@@ -27,10 +27,10 @@
    "ccy": "USD",
    "shares": 85.8694,
    "cost_px": 69.99,
-   "last_px": 55.93,
-   "pl_pct": -20.09,
+   "last_px": 55.94,
+   "pl_pct": -20.08,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 4.96
+   "weight_now_pct": 5.0
   },
   {
    "name": "Siemens Energy",
@@ -40,10 +40,10 @@
    "ccy": "EUR",
    "shares": 35.0027,
    "cost_px": 150.46,
-   "last_px": 130.04,
-   "pl_pct": -18.11,
+   "last_px": 126.48,
+   "pl_pct": -19.92,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 5.08
+   "weight_now_pct": 5.01
   },
   {
    "name": "Palantir Tech.",
@@ -53,10 +53,10 @@
    "ccy": "USD",
    "shares": 48.7152,
    "cost_px": 123.37,
-   "last_px": 177.92,
-   "pl_pct": 44.22,
+   "last_px": 183.71,
+   "pl_pct": 48.91,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 8.94
+   "weight_now_pct": 9.32
   },
   {
    "name": "Iberdrola",
@@ -66,10 +66,10 @@
    "ccy": "EUR",
    "shares": 250.0714,
    "cost_px": 21.06,
-   "last_px": 23.82,
-   "pl_pct": 7.17,
+   "last_px": 23.52,
+   "pl_pct": 6.39,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 6.65
+   "weight_now_pct": 6.66
   },
   {
    "name": "China Yangtze Power",
@@ -80,9 +80,9 @@
    "shares": 1406.4521,
    "cost_px": 28.94,
    "last_px": 31.15,
-   "pl_pct": 9.45,
+   "pl_pct": 9.43,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 6.79
+   "weight_now_pct": 6.85
   },
   {
    "name": "SK hynix",
@@ -92,10 +92,10 @@
    "ccy": "KRW",
    "shares": 4.6214,
    "cost_px": 1919000.0,
-   "last_px": 1253000.0,
-   "pl_pct": -26.81,
+   "last_px": 1234000.0,
+   "pl_pct": -28.05,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 4.54
+   "weight_now_pct": 4.5
   },
   {
    "name": "Air Liquide",
@@ -105,10 +105,10 @@
    "ccy": "EUR",
    "shares": 29.9949,
    "cost_px": 175.58,
-   "last_px": 194.26,
-   "pl_pct": 4.84,
+   "last_px": 193.86,
+   "pl_pct": 5.18,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 6.5
+   "weight_now_pct": 6.58
   },
   {
    "name": "American Tower",
@@ -118,10 +118,10 @@
    "ccy": "USD",
    "shares": 36.5017,
    "cost_px": 164.65,
-   "last_px": 187.78,
-   "pl_pct": 14.05,
+   "last_px": 185.76,
+   "pl_pct": 12.82,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 7.07
+   "weight_now_pct": 7.06
   },
   {
    "name": "Veolia Environnement",
@@ -131,10 +131,10 @@
    "ccy": "EUR",
    "shares": 143.1893,
    "cost_px": 36.78,
-   "last_px": 35.71,
-   "pl_pct": -8.0,
+   "last_px": 36.25,
+   "pl_pct": -6.11,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 5.71
+   "weight_now_pct": 5.87
   },
   {
    "name": "Astera Labs",
@@ -144,10 +144,10 @@
    "ccy": "USD",
    "shares": 18.3809,
    "cost_px": 326.97,
-   "last_px": 201.43,
-   "pl_pct": -38.39,
+   "last_px": 182.18,
+   "pl_pct": -44.28,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 3.82
+   "weight_now_pct": 3.49
   },
   {
    "name": "Deere & Company",
@@ -157,10 +157,10 @@
    "ccy": "USD",
    "shares": 9.8521,
    "cost_px": 610.02,
-   "last_px": 670.16,
-   "pl_pct": 9.86,
+   "last_px": 651.99,
+   "pl_pct": 6.88,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 6.81
+   "weight_now_pct": 6.69
   },
   {
    "name": "Linde plc",
@@ -170,10 +170,10 @@
    "ccy": "USD",
    "shares": 11.87,
    "cost_px": 506.32,
-   "last_px": 528.92,
-   "pl_pct": 4.46,
+   "last_px": 516.36,
+   "pl_pct": 1.98,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 6.48
+   "weight_now_pct": 6.38
   },
   {
    "name": "Advantest",
@@ -183,10 +183,10 @@
    "ccy": "JPY",
    "shares": 31.822,
    "cost_px": 30800.0,
-   "last_px": 27950.0,
-   "pl_pct": -8.04,
+   "last_px": 27780.0,
+   "pl_pct": -8.47,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 5.7
+   "weight_now_pct": 5.73
   },
   {
    "name": "Daikin Industries",
@@ -196,10 +196,10 @@
    "ccy": "JPY",
    "shares": 40.6434,
    "cost_px": 24115.0,
-   "last_px": 24300.0,
-   "pl_pct": 2.11,
+   "last_px": 24130.0,
+   "pl_pct": 1.54,
    "weight_target_pct": 6.01,
-   "weight_now_pct": 6.33
+   "weight_now_pct": 6.35
   },
   {
    "name": "Nutrien",
@@ -209,10 +209,10 @@
    "ccy": "CAD",
    "shares": 59.2736,
    "cost_px": 96.48,
-   "last_px": 97.77,
-   "pl_pct": 0.01,
+   "last_px": 94.74,
+   "pl_pct": -2.95,
    "weight_target_pct": 4.06,
-   "weight_now_pct": 4.19
+   "weight_now_pct": 4.1
   },
   {
    "name": "BYD Company",
@@ -222,10 +222,10 @@
    "ccy": "HKD",
    "shares": 351.0931,
    "cost_px": 88.65,
-   "last_px": 54.75,
-   "pl_pct": -38.19,
+   "last_px": 56.45,
+   "pl_pct": -36.25,
    "weight_target_pct": 3.97,
-   "weight_now_pct": 2.53
+   "weight_now_pct": 2.64
   },
   {
    "name": "Talen Energy",
@@ -235,10 +235,10 @@
    "ccy": "USD",
    "shares": 10.3884,
    "cost_px": 379.27,
-   "last_px": 380.78,
-   "pl_pct": 0.4,
+   "last_px": 364.88,
+   "pl_pct": -3.79,
    "weight_target_pct": 3.94,
-   "weight_now_pct": 4.08
+   "weight_now_pct": 3.95
   },
   {
    "name": "Kazatomprom",
@@ -248,10 +248,10 @@
    "ccy": "USD",
    "shares": 35.6391,
    "cost_px": 66.5,
-   "last_px": 55.7,
-   "pl_pct": -16.24,
+   "last_px": 55.0,
+   "pl_pct": -17.29,
    "weight_target_pct": 2.37,
-   "weight_now_pct": 2.05
+   "weight_now_pct": 2.04
   },
   {
    "name": "BHP Group",
@@ -261,10 +261,10 @@
    "ccy": "AUD",
    "shares": 24.3048,
    "cost_px": 60.63,
-   "last_px": 57.09,
-   "pl_pct": -10.81,
+   "last_px": 58.1,
+   "pl_pct": -9.89,
    "weight_target_pct": 1.03,
-   "weight_now_pct": 0.95
+   "weight_now_pct": 0.97
   },
   {
    "name": "Prysmian S.p.A.",
@@ -274,26 +274,26 @@
    "ccy": "EUR",
    "shares": 3.3356,
    "cost_px": 126.1,
-   "last_px": 106.85,
-   "pl_pct": -19.71,
+   "last_px": 103.5,
+   "pl_pct": -21.81,
    "weight_target_pct": 0.48,
-   "weight_now_pct": 0.4
+   "weight_now_pct": 0.39
   }
  ],
  "metrics": {
-  "perf_total_pct": -3.09,
-  "vol_ann_pct": 21.75,
-  "sharpe": -0.27,
+  "perf_total_pct": -3.96,
+  "vol_ann_pct": 21.56,
+  "sharpe": -0.37,
   "max_dd_pct": -14.62,
-  "var95_1w_pct": 5.04,
-  "nav_last": 96910.0
+  "var95_1w_pct": 4.99,
+  "nav_last": 96044.0
  },
  "monthly_pct": {
   "2026-08": 2.74,
   "2026-09": 0.51,
   "2026-10": -2.63,
   "2026-11": -2.91,
-  "2026-12": 1.01
+  "2026-12": 0.11
  },
  "nav_weekly": [
   [
@@ -375,25 +375,29 @@
   [
    "2026-12-04",
    96910.0
+  ],
+  [
+   "2026-12-11",
+   96044.0
   ]
  ],
- "asof": "2026-12-04",
+ "asof": "2026-12-08",
  "construction_date": "2026-07-22",
  "backtest_2026": {
   "label": "Simulazione 2026 (backtest, dati reali)",
   "quant": {
    "stats": {
-    "cagr_pct": 21.68,
-    "sortino": 0.78,
-    "calmar": 0.94,
+    "cagr_pct": 19.72,
+    "sortino": 0.73,
+    "calmar": 0.86,
     "months_n": 12,
-    "months_positive_pct": 67.0,
+    "months_positive_pct": 58.0,
     "best_month_pct": 16.97,
     "worst_month_pct": -11.77,
     "var95_1m_hist_pct": 10.38,
     "cvar95_1m_hist_pct": 11.77,
-    "skew_monthly": 0.23,
-    "kurtosis_monthly": -0.41,
+    "skew_monthly": 0.27,
+    "kurtosis_monthly": -0.43,
     "rolling12_median_pct": null,
     "rolling12_min_pct": null,
     "rolling12_max_pct": null,
@@ -595,6 +599,10 @@
     [
      "2026-12-04",
      -17.02
+    ],
+    [
+     "2026-12-11",
+     -18.09
     ]
    ],
    "max_dd_date": "2026-11-20",
@@ -611,8 +619,8 @@
      "m09": 1.87,
      "m10": -4.96,
      "m11": -4.01,
-     "m12": 0.69,
-     "tot": 19.91
+     "m12": -0.62,
+     "tot": 18.36
     }
    },
    "correlations": {
@@ -645,10 +653,10 @@
       0.39,
       0.03,
       -0.1,
-      0.14,
+      0.15,
       -0.13,
       -0.11,
-      0.1,
+      0.09,
       0.51,
       0.18,
       -0.05,
@@ -657,7 +665,7 @@
       0.01,
       0.05,
       0.35,
-      0.22,
+      0.21,
       0.03,
       0.4
      ],
@@ -665,21 +673,21 @@
       0.36,
       1.0,
       0.15,
-      0.27,
+      0.26,
       -0.18,
       0.26,
       0.09,
       -0.23,
-      0.35,
+      0.34,
       0.44,
       0.13,
-      0.05,
+      0.06,
       0.41,
       0.15,
-      -0.07,
-      0.03,
+      -0.06,
+      0.02,
       0.46,
-      0.45,
+      0.44,
       0.22,
       0.77
      ],
@@ -694,20 +702,20 @@
       0.01,
       -0.06,
       0.3,
-      -0.05,
+      -0.06,
       -0.07,
       0.04,
       0.06,
       -0.1,
       -0.01,
-      0.19,
+      0.18,
       0.17,
-      -0.03,
-      0.14
+      -0.02,
+      0.13
      ],
      [
       0.03,
-      0.27,
+      0.26,
       -0.17,
       1.0,
       -0.13,
@@ -720,7 +728,7 @@
       0.16,
       0.18,
       0.08,
-      0.13,
+      0.14,
       0.01,
       0.05,
       0.2,
@@ -750,7 +758,7 @@
       -0.17
      ],
      [
-      0.14,
+      0.15,
       0.26,
       -0.03,
       0.22,
@@ -758,8 +766,8 @@
       1.0,
       0.09,
       -0.16,
-      0.07,
-      0.17,
+      0.06,
+      0.18,
       0.05,
       -0.11,
       0.66,
@@ -789,7 +797,7 @@
       0.18,
       0.03,
       -0.03,
-      0.08,
+      0.09,
       0.3,
       0.11
      ],
@@ -816,23 +824,23 @@
       -0.23
      ],
      [
-      0.1,
-      0.35,
+      0.09,
+      0.34,
       -0.06,
       0.55,
       -0.09,
-      0.07,
+      0.06,
       0.41,
       0.08,
       1.0,
       -0.01,
       0.2,
-      0.25,
+      0.24,
       0.14,
       0.15,
-      0.14,
-      0.01,
-      0.17,
+      0.13,
+      0.02,
+      0.16,
       0.21,
       0.27,
       0.27
@@ -843,26 +851,26 @@
       0.3,
       -0.03,
       -0.09,
-      0.17,
+      0.18,
       -0.13,
       -0.25,
       -0.01,
       1.0,
       0.12,
-      -0.09,
+      -0.08,
       0.2,
       0.03,
-      -0.07,
-      0.01,
+      -0.06,
+      0.0,
       0.46,
-      0.25,
+      0.24,
       -0.05,
       0.49
      ],
      [
       0.18,
       0.13,
-      -0.05,
+      -0.06,
       0.03,
       -0.03,
       0.05,
@@ -871,9 +879,9 @@
       0.2,
       0.12,
       1.0,
-      0.23,
+      0.24,
       0.01,
-      -0.05,
+      -0.04,
       0.22,
       0.03,
       0.11,
@@ -883,21 +891,21 @@
      ],
      [
       -0.05,
-      0.05,
+      0.06,
       -0.07,
       0.16,
       -0.03,
       -0.11,
       0.38,
       0.15,
-      0.25,
-      -0.09,
-      0.23,
+      0.24,
+      -0.08,
+      0.24,
       1.0,
       -0.03,
-      0.12,
+      0.13,
       0.24,
-      0.05,
+      0.04,
       -0.09,
       0.01,
       0.12,
@@ -936,12 +944,12 @@
       -0.06,
       0.15,
       0.03,
-      -0.05,
-      0.12,
+      -0.04,
+      0.13,
       0.25,
       1.0,
       0.02,
-      0.04,
+      0.03,
       0.02,
       0.1,
       0.29,
@@ -949,15 +957,15 @@
      ],
      [
       0.01,
-      -0.07,
+      -0.06,
       -0.1,
-      0.13,
+      0.14,
       0.09,
       -0.05,
       0.18,
       0.01,
-      0.14,
-      -0.07,
+      0.13,
+      -0.06,
       0.22,
       0.24,
       -0.04,
@@ -966,70 +974,70 @@
       0.14,
       -0.04,
       0.08,
-      0.12,
-      -0.01
+      0.11,
+      -0.0
      ],
      [
       0.05,
-      0.03,
+      0.02,
       -0.01,
       0.01,
       -0.01,
       0.06,
       0.03,
       0.05,
-      0.01,
-      0.01,
+      0.02,
+      0.0,
       0.03,
-      0.05,
-      0.09,
       0.04,
+      0.09,
+      0.03,
       0.14,
       1.0,
-      0.03,
-      0.09,
+      0.02,
+      0.1,
       0.14,
-      0.04
+      0.03
      ],
      [
       0.35,
       0.46,
-      0.19,
+      0.18,
       0.05,
       -0.11,
       0.16,
       -0.03,
       -0.09,
-      0.17,
+      0.16,
       0.46,
       0.11,
       -0.09,
       0.27,
       0.02,
       -0.04,
-      0.03,
+      0.02,
       1.0,
       0.19,
       0.1,
       0.44
      ],
      [
-      0.22,
-      0.45,
+      0.21,
+      0.44,
       0.17,
       0.2,
       -0.16,
       0.22,
-      0.08,
+      0.09,
       -0.07,
       0.21,
-      0.25,
+      0.24,
       0.05,
       0.01,
       0.25,
       0.1,
       0.08,
-      0.09,
+      0.1,
       0.19,
       1.0,
       0.24,
@@ -1038,7 +1046,7 @@
      [
       0.03,
       0.22,
-      -0.03,
+      -0.02,
       0.24,
       -0.1,
       0.41,
@@ -1050,7 +1058,7 @@
       0.12,
       0.41,
       0.29,
-      0.12,
+      0.11,
       0.14,
       0.1,
       0.24,
@@ -1060,7 +1068,7 @@
      [
       0.4,
       0.77,
-      0.14,
+      0.13,
       0.24,
       -0.17,
       0.32,
@@ -1072,8 +1080,8 @@
       0.02,
       0.4,
       0.16,
-      -0.01,
-      0.04,
+      -0.0,
+      0.03,
       0.44,
       0.36,
       0.23,
@@ -1082,12 +1090,12 @@
     ]
    }
   },
-  "note": "Simulazione retrospettiva 01/01/2026→2026-12-04 con i pesi correnti e dati di mercato reali. NON è un track record: portafoglio costruito il 2026-07-22.",
+  "note": "Simulazione retrospettiva 01/01/2026→2026-12-08 con i pesi correnti e dati di mercato reali. NON è un track record: portafoglio costruito il 2026-07-22.",
   "metrics": {
-   "perf_total_pct": 19.91,
-   "vol_ann_pct": 25.99,
+   "perf_total_pct": 18.36,
+   "vol_ann_pct": 25.9,
    "max_dd_pct": -23.05,
-   "sharpe": 0.86
+   "sharpe": 0.8
   },
   "monthly_pct": {
    "2026-01": 8.47,
@@ -1101,7 +1109,7 @@
    "2026-09": 1.87,
    "2026-10": -4.96,
    "2026-11": -4.01,
-   "2026-12": 0.69
+   "2026-12": -0.62
   },
   "nav_weekly": [
    [
@@ -1299,6 +1307,10 @@
    [
     "2026-12-04",
     119915.0
+   ],
+   [
+    "2026-12-11",
+    118359.0
    ]
   ]
  },
