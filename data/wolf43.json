@@ -2,7 +2,7 @@
  "portfolio": "wolf43",
  "quant": {
   "stats": {
-   "cagr_pct": 17.86,
+   "cagr_pct": 17.81,
    "sortino": 0.65,
    "calmar": 0.65,
    "months_n": 12,
@@ -234,7 +234,7 @@
     "m09": 2.2,
     "m10": -8.23,
     "m11": -4.72,
-    "m12": 0.08,
+    "m12": 0.09,
     "tot": 16.64
    }
   },
@@ -251,7 +251,7 @@
     [
      1.0,
      0.72,
-     0.54,
+     0.53,
      0.29,
      0.52,
      0.4
@@ -265,7 +265,7 @@
      0.39
     ],
     [
-     0.54,
+     0.53,
      0.66,
      1.0,
      0.33,
@@ -302,16 +302,16 @@
  "label": "WOLF 43 — World to Come",
  "base_currency": "EUR",
  "inception": "2026-01-01",
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "status": "live",
  "methodology": "44 titoli globali sui colli di bottiglia strutturali; quote fisse da inception, dividendi lordi a cassa; NAV EOD in EUR; vol e VaR dichiarati su rendimenti giornalieri (252) e settimanali (52).",
  "metrics": {
   "perf_total_pct": 16.64,
-  "vol_ann_pct": 27.66,
-  "sharpe": 0.72,
+  "vol_ann_pct": 27.6,
+  "sharpe": 0.71,
   "max_dd_pct": -27.47,
-  "var95_1w_pct": 6.41,
-  "nav_last": 1166381.0
+  "var95_1w_pct": 6.39,
+  "nav_last": 1166426.0
  },
  "monthly_pct": {
   "2026-01": 8.72,
@@ -325,7 +325,7 @@
   "2026-09": 2.2,
   "2026-10": -8.23,
   "2026-11": -4.72,
-  "2026-12": 0.08
+  "2026-12": 0.09
  },
  "nav_weekly": [
   [
@@ -470,19 +470,19 @@
   ],
   [
    "2026-09-04",
-   1310343.0
+   1310344.0
   ],
   [
    "2026-09-11",
-   1300698.0
+   1300699.0
   ],
   [
    "2026-09-18",
-   1298274.0
+   1298275.0
   ],
   [
    "2026-09-25",
-   1333359.0
+   1333360.0
   ],
   [
    "2026-10-02",
@@ -494,39 +494,39 @@
   ],
   [
    "2026-10-16",
-   1254147.0
+   1254148.0
   ],
   [
    "2026-10-23",
-   1206668.0
+   1206669.0
   ],
   [
    "2026-10-30",
-   1223136.0
+   1223137.0
   ],
   [
    "2026-11-06",
-   1136038.0
+   1136039.0
   ],
   [
    "2026-11-13",
-   1203397.0
+   1203398.0
   ],
   [
    "2026-11-20",
-   1087094.0
+   1087095.0
   ],
   [
    "2026-11-27",
-   1130433.0
+   1130434.0
   ],
   [
    "2026-12-04",
-   1186850.0
+   1186851.0
   ],
   [
    "2026-12-11",
-   1166381.0
+   1166426.0
   ]
  ],
  "holdings": [
@@ -538,11 +538,11 @@
    "ccy": "EUR",
    "shares": 44.5,
    "cost_px": 921.4,
-   "last_px": 1223.0,
-   "pl_pct": 32.73,
-   "contrib_pp": 1.34,
+   "last_px": 1200.0,
+   "pl_pct": 30.24,
+   "contrib_pp": 1.24,
    "weight_target_pct": 4.1,
-   "weight_now_pct": 4.67
+   "weight_now_pct": 4.58
   },
   {
    "name": "Schneider Electric",
@@ -552,11 +552,11 @@
    "ccy": "EUR",
    "shares": 174.54,
    "cost_px": 234.9,
-   "last_px": 226.85,
-   "pl_pct": -3.43,
-   "contrib_pp": -0.14,
+   "last_px": 229.9,
+   "pl_pct": -2.13,
+   "contrib_pp": -0.09,
    "weight_target_pct": 4.1,
-   "weight_now_pct": 3.39
+   "weight_now_pct": 3.44
   },
   {
    "name": "Taiwan Semi. (TSM)",
@@ -566,11 +566,11 @@
    "ccy": "USD",
    "shares": 154.63,
    "cost_px": 303.89,
-   "last_px": 337.64,
-   "pl_pct": 20.06,
-   "contrib_pp": 0.8,
+   "last_px": 341.43,
+   "pl_pct": 21.47,
+   "contrib_pp": 0.86,
    "weight_target_pct": 4.0,
-   "weight_now_pct": 4.12
+   "weight_now_pct": 4.17
   },
   {
    "name": "ABB Ltd",
@@ -580,11 +580,11 @@
    "ccy": "CHF",
    "shares": 573.35,
    "cost_px": 59.22,
-   "last_px": 69.2,
-   "pl_pct": 17.3,
-   "contrib_pp": 0.63,
+   "last_px": 69.6,
+   "pl_pct": 17.56,
+   "contrib_pp": 0.64,
    "weight_target_pct": 3.65,
-   "weight_now_pct": 3.67
+   "weight_now_pct": 3.68
   },
   {
    "name": "Prysmian S.p.A.",
@@ -594,11 +594,11 @@
    "ccy": "EUR",
    "shares": 405.19,
    "cost_px": 86.38,
-   "last_px": 103.5,
-   "pl_pct": 19.82,
-   "contrib_pp": 0.69,
+   "last_px": 102.25,
+   "pl_pct": 18.37,
+   "contrib_pp": 0.64,
    "weight_target_pct": 3.5,
-   "weight_now_pct": 3.6
+   "weight_now_pct": 3.55
   },
   {
    "name": "Constellation Energy",
@@ -608,11 +608,11 @@
    "ccy": "USD",
    "shares": 111.4,
    "cost_px": 353.27,
-   "last_px": 240.12,
-   "pl_pct": -26.55,
-   "contrib_pp": -0.89,
+   "last_px": 242.32,
+   "pl_pct": -25.84,
+   "contrib_pp": -0.87,
    "weight_target_pct": 3.35,
-   "weight_now_pct": 2.11
+   "weight_now_pct": 2.13
   },
   {
    "name": "Vertiv Holdings",
@@ -622,11 +622,11 @@
    "ccy": "USD",
    "shares": 242.91,
    "cost_px": 162.01,
-   "last_px": 178.85,
-   "pl_pct": 19.29,
-   "contrib_pp": 0.65,
+   "last_px": 185.03,
+   "pl_pct": 23.47,
+   "contrib_pp": 0.79,
    "weight_target_pct": 3.35,
-   "weight_now_pct": 3.43
+   "weight_now_pct": 3.55
   },
   {
    "name": "Tokyo Electron",
@@ -636,11 +636,11 @@
    "ccy": "JPY",
    "shares": 870.54,
    "cost_px": 6864.0,
-   "last_px": 8783.0,
-   "pl_pct": 34.87,
-   "contrib_pp": 1.13,
+   "last_px": 8078.0,
+   "pl_pct": 23.81,
+   "contrib_pp": 0.77,
    "weight_target_pct": 3.25,
-   "weight_now_pct": 3.76
+   "weight_now_pct": 3.45
   },
   {
    "name": "Air Liquide",
@@ -650,11 +650,11 @@
    "ccy": "EUR",
    "shares": 199.05,
    "cost_px": 145.69,
-   "last_px": 193.86,
-   "pl_pct": 33.06,
-   "contrib_pp": 0.96,
+   "last_px": 192.96,
+   "pl_pct": 32.44,
+   "contrib_pp": 0.94,
    "weight_target_pct": 2.9,
-   "weight_now_pct": 3.31
+   "weight_now_pct": 3.29
   },
   {
    "name": "Xylem",
@@ -664,8 +664,8 @@
    "ccy": "USD",
    "shares": 250.16,
    "cost_px": 136.18,
-   "last_px": 99.23,
-   "pl_pct": -21.26,
+   "last_px": 99.17,
+   "pl_pct": -21.27,
    "contrib_pp": -0.62,
    "weight_target_pct": 2.9,
    "weight_now_pct": 1.96
@@ -678,11 +678,11 @@
    "ccy": "USD",
    "shares": 107.11,
    "cost_px": 312.58,
-   "last_px": 307.0,
-   "pl_pct": 6.13,
-   "contrib_pp": 0.17,
+   "last_px": 311.87,
+   "pl_pct": 7.86,
+   "contrib_pp": 0.22,
    "weight_target_pct": 2.85,
-   "weight_now_pct": 2.59
+   "weight_now_pct": 2.64
   },
   {
    "name": "Hitachi Ltd",
@@ -692,9 +692,9 @@
    "ccy": "JPY",
    "shares": 1068.94,
    "cost_px": 4902.0,
-   "last_px": 5559.0,
-   "pl_pct": 19.53,
-   "contrib_pp": 0.56,
+   "last_px": 5562.0,
+   "pl_pct": 19.37,
+   "contrib_pp": 0.55,
    "weight_target_pct": 2.85,
    "weight_now_pct": 2.92
   },
@@ -706,11 +706,11 @@
    "ccy": "CAD",
    "shares": 352.05,
    "cost_px": 125.68,
-   "last_px": 93.2,
-   "pl_pct": -22.99,
-   "contrib_pp": -0.63,
+   "last_px": 94.26,
+   "pl_pct": -22.05,
+   "contrib_pp": -0.61,
    "weight_target_pct": 2.75,
-   "weight_now_pct": 1.82
+   "weight_now_pct": 1.84
   },
   {
    "name": "Linde plc",
@@ -720,11 +720,11 @@
    "ccy": "USD",
    "shares": 75.76,
    "cost_px": 426.39,
-   "last_px": 517.4,
-   "pl_pct": 31.12,
-   "contrib_pp": 0.86,
+   "last_px": 519.96,
+   "pl_pct": 31.83,
+   "contrib_pp": 0.88,
    "weight_target_pct": 2.75,
-   "weight_now_pct": 3.09
+   "weight_now_pct": 3.11
   },
   {
    "name": "SK hynix",
@@ -734,11 +734,11 @@
    "ccy": "KRW",
    "shares": 68.88,
    "cost_px": 651000.0,
-   "last_px": 1270000.0,
-   "pl_pct": 131.06,
-   "contrib_pp": 3.47,
+   "last_px": 1229000.0,
+   "pl_pct": 122.97,
+   "contrib_pp": 3.26,
    "weight_target_pct": 2.65,
-   "weight_now_pct": 5.25
+   "weight_now_pct": 5.07
   },
   {
    "name": "Siemens Energy",
@@ -748,11 +748,11 @@
    "ccy": "EUR",
    "shares": 220.1,
    "cost_px": 120.4,
-   "last_px": 126.48,
-   "pl_pct": 5.05,
-   "contrib_pp": 0.13,
+   "last_px": 128.7,
+   "pl_pct": 6.89,
+   "contrib_pp": 0.18,
    "weight_target_pct": 2.65,
-   "weight_now_pct": 2.39
+   "weight_now_pct": 2.43
   },
   {
    "name": "BHP Group",
@@ -762,11 +762,11 @@
    "ccy": "AUD",
    "shares": 906.31,
    "cost_px": 45.49,
-   "last_px": 58.1,
-   "pl_pct": 35.57,
-   "contrib_pp": 0.84,
+   "last_px": 57.8,
+   "pl_pct": 34.92,
+   "contrib_pp": 0.82,
    "weight_target_pct": 2.35,
-   "weight_now_pct": 2.73
+   "weight_now_pct": 2.72
   },
   {
    "name": "CATL",
@@ -776,11 +776,11 @@
    "ccy": "HKD",
    "shares": 415.91,
    "cost_px": 505.5,
-   "last_px": 295.8,
-   "pl_pct": -37.21,
-   "contrib_pp": -0.86,
+   "last_px": 292.6,
+   "pl_pct": -37.82,
+   "contrib_pp": -0.87,
    "weight_target_pct": 2.3,
-   "weight_now_pct": 1.24
+   "weight_now_pct": 1.23
   },
   {
    "name": "Kazatomprom",
@@ -790,11 +790,11 @@
    "ccy": "USD",
    "shares": 484.21,
    "cost_px": 55.8,
-   "last_px": 55.0,
-   "pl_pct": 6.51,
-   "contrib_pp": 0.15,
+   "last_px": 56.1,
+   "pl_pct": 8.69,
+   "contrib_pp": 0.2,
    "weight_target_pct": 2.3,
-   "weight_now_pct": 2.1
+   "weight_now_pct": 2.14
   },
   {
    "name": "Reliance Industries",
@@ -804,9 +804,9 @@
    "ccy": "USD",
    "shares": 385.98,
    "cost_px": 70.0,
-   "last_px": 56.7,
-   "pl_pct": -12.47,
-   "contrib_pp": -0.29,
+   "last_px": 56.8,
+   "pl_pct": -12.28,
+   "contrib_pp": -0.28,
    "weight_target_pct": 2.3,
    "weight_now_pct": 1.73
   },
@@ -818,11 +818,11 @@
    "ccy": "USD",
    "shares": 167.48,
    "cost_px": 161.33,
-   "last_px": 131.05,
-   "pl_pct": -12.22,
-   "contrib_pp": -0.28,
+   "last_px": 137.04,
+   "pl_pct": -8.17,
+   "contrib_pp": -0.19,
    "weight_target_pct": 2.3,
-   "weight_now_pct": 1.73
+   "weight_now_pct": 1.81
   },
   {
    "name": "Antofagasta plc",
@@ -832,11 +832,11 @@
    "ccy": "GBp",
    "shares": 572.04,
    "cost_px": 32.79,
-   "last_px": 29.56,
-   "pl_pct": -5.97,
-   "contrib_pp": -0.13,
+   "last_px": 29.65,
+   "pl_pct": -5.5,
+   "contrib_pp": -0.12,
    "weight_target_pct": 2.15,
-   "weight_now_pct": 1.73
+   "weight_now_pct": 1.74
   },
   {
    "name": "China Yangtze Power",
@@ -846,11 +846,11 @@
    "ccy": "CNY",
    "shares": 6499.68,
    "cost_px": 27.19,
-   "last_px": 30.5,
-   "pl_pct": 27.22,
-   "contrib_pp": 0.59,
+   "last_px": 30.4,
+   "pl_pct": 26.73,
+   "contrib_pp": 0.57,
    "weight_target_pct": 2.15,
-   "weight_now_pct": 2.35
+   "weight_now_pct": 2.34
   },
   {
    "name": "Iberdrola",
@@ -860,11 +860,11 @@
    "ccy": "EUR",
    "shares": 1164.37,
    "cost_px": 18.47,
-   "last_px": 23.52,
-   "pl_pct": 27.38,
-   "contrib_pp": 0.59,
+   "last_px": 23.14,
+   "pl_pct": 25.32,
+   "contrib_pp": 0.54,
    "weight_target_pct": 2.15,
-   "weight_now_pct": 2.35
+   "weight_now_pct": 2.31
   },
   {
    "name": "Kurita Water Industries",
@@ -874,11 +874,11 @@
    "ccy": "JPY",
    "shares": 622.71,
    "cost_px": 6348.0,
-   "last_px": 5676.0,
-   "pl_pct": -5.75,
-   "contrib_pp": -0.12,
+   "last_px": 5656.0,
+   "pl_pct": -6.27,
+   "contrib_pp": -0.13,
    "weight_target_pct": 2.15,
-   "weight_now_pct": 1.74
+   "weight_now_pct": 1.73
   },
   {
    "name": "Daikin Industries",
@@ -888,11 +888,11 @@
    "ccy": "JPY",
    "shares": 192.28,
    "cost_px": 20080.0,
-   "last_px": 23830.0,
-   "pl_pct": 25.09,
-   "contrib_pp": 0.53,
+   "last_px": 23655.0,
+   "pl_pct": 23.93,
+   "contrib_pp": 0.5,
    "weight_target_pct": 2.1,
-   "weight_now_pct": 2.25
+   "weight_now_pct": 2.23
   },
   {
    "name": "Samsung Electronics",
@@ -902,11 +902,11 @@
    "ccy": "KRW",
    "shares": 289.3,
    "cost_px": 119900.0,
-   "last_px": 187000.0,
-   "pl_pct": 84.73,
-   "contrib_pp": 1.74,
+   "last_px": 182400.0,
+   "pl_pct": 79.67,
+   "contrib_pp": 1.63,
    "weight_target_pct": 2.05,
-   "weight_now_pct": 3.25
+   "weight_now_pct": 3.16
   },
   {
    "name": "Deere & Company",
@@ -916,11 +916,11 @@
    "ccy": "USD",
    "shares": 49.2,
    "cost_px": 465.57,
-   "last_px": 652.69,
-   "pl_pct": 51.49,
-   "contrib_pp": 1.0,
+   "last_px": 663.88,
+   "pl_pct": 54.16,
+   "contrib_pp": 1.06,
    "weight_target_pct": 1.95,
-   "weight_now_pct": 2.53
+   "weight_now_pct": 2.58
   },
   {
    "name": "Nutrien",
@@ -930,11 +930,11 @@
    "ccy": "CAD",
    "shares": 370.33,
    "cost_px": 84.72,
-   "last_px": 94.5,
-   "pl_pct": 15.83,
-   "contrib_pp": 0.31,
+   "last_px": 95.91,
+   "pl_pct": 17.66,
+   "contrib_pp": 0.34,
    "weight_target_pct": 1.95,
-   "weight_now_pct": 1.94
+   "weight_now_pct": 1.97
   },
   {
    "name": "Advantest",
@@ -944,11 +944,11 @@
    "ccy": "JPY",
    "shares": 173.23,
    "cost_px": 19635.0,
-   "last_px": 28035.0,
-   "pl_pct": 50.5,
-   "contrib_pp": 0.93,
+   "last_px": 26760.0,
+   "pl_pct": 43.38,
+   "contrib_pp": 0.8,
    "weight_target_pct": 1.85,
-   "weight_now_pct": 2.39
+   "weight_now_pct": 2.27
   },
   {
    "name": "Veolia Environnement",
@@ -958,11 +958,11 @@
    "ccy": "EUR",
    "shares": 538.36,
    "cost_px": 29.72,
-   "last_px": 36.25,
-   "pl_pct": 21.97,
-   "contrib_pp": 0.35,
+   "last_px": 36.4,
+   "pl_pct": 22.48,
+   "contrib_pp": 0.36,
    "weight_target_pct": 1.6,
-   "weight_now_pct": 1.67
+   "weight_now_pct": 1.68
   },
   {
    "name": "American Tower",
@@ -972,11 +972,11 @@
    "ccy": "USD",
    "shares": 97.02,
    "cost_px": 175.57,
-   "last_px": 186.76,
-   "pl_pct": 14.94,
-   "contrib_pp": 0.22,
+   "last_px": 190.65,
+   "pl_pct": 17.4,
+   "contrib_pp": 0.25,
    "weight_target_pct": 1.45,
-   "weight_now_pct": 1.43
+   "weight_now_pct": 1.46
   },
   {
    "name": "CRISPR Therapeutics",
@@ -986,11 +986,11 @@
    "ccy": "USD",
    "shares": 324.82,
    "cost_px": 52.44,
-   "last_px": 45.45,
-   "pl_pct": -6.35,
-   "contrib_pp": -0.09,
+   "last_px": 46.38,
+   "pl_pct": -4.38,
+   "contrib_pp": -0.06,
    "weight_target_pct": 1.45,
-   "weight_now_pct": 1.16
+   "weight_now_pct": 1.19
   },
   {
    "name": "Palantir Tech.",
@@ -1000,11 +1000,11 @@
    "ccy": "USD",
    "shares": 95.83,
    "cost_px": 177.75,
-   "last_px": 184.42,
-   "pl_pct": 12.11,
-   "contrib_pp": 0.18,
+   "last_px": 188.41,
+   "pl_pct": 14.59,
+   "contrib_pp": 0.21,
    "weight_target_pct": 1.45,
-   "weight_now_pct": 1.39
+   "weight_now_pct": 1.42
   },
   {
    "name": "Rocket Lab USA",
@@ -1014,11 +1014,11 @@
    "ccy": "USD",
    "shares": 244.17,
    "cost_px": 69.76,
-   "last_px": 57.14,
-   "pl_pct": -11.49,
-   "contrib_pp": -0.17,
+   "last_px": 58.06,
+   "pl_pct": -10.02,
+   "contrib_pp": -0.15,
    "weight_target_pct": 1.45,
-   "weight_now_pct": 1.1
+   "weight_now_pct": 1.12
   },
   {
    "name": "Talen Energy",
@@ -1028,11 +1028,11 @@
    "ccy": "USD",
    "shares": 45.44,
    "cost_px": 374.84,
-   "last_px": 365.52,
-   "pl_pct": 5.37,
-   "contrib_pp": 0.08,
+   "last_px": 378.56,
+   "pl_pct": 9.18,
+   "contrib_pp": 0.13,
    "weight_target_pct": 1.45,
-   "weight_now_pct": 1.31
+   "weight_now_pct": 1.36
   },
   {
    "name": "BYD Company",
@@ -1042,11 +1042,11 @@
    "ccy": "HKD",
    "shares": 1345.67,
    "cost_px": 95.1,
-   "last_px": 55.0,
-   "pl_pct": -37.94,
-   "contrib_pp": -0.53,
+   "last_px": 53.45,
+   "pl_pct": -39.63,
+   "contrib_pp": -0.55,
    "weight_target_pct": 1.4,
-   "weight_now_pct": 0.74
+   "weight_now_pct": 0.72
   },
   {
    "name": "Marvell Technology",
@@ -1056,11 +1056,11 @@
    "ccy": "USD",
    "shares": 193.53,
    "cost_px": 84.98,
-   "last_px": 146.79,
-   "pl_pct": 86.65,
-   "contrib_pp": 1.21,
+   "last_px": 153.88,
+   "pl_pct": 95.76,
+   "contrib_pp": 1.34,
    "weight_target_pct": 1.4,
-   "weight_now_pct": 2.24
+   "weight_now_pct": 2.35
   },
   {
    "name": "SQM",
@@ -1070,11 +1070,11 @@
    "ccy": "USD",
    "shares": 204.89,
    "cost_px": 68.8,
-   "last_px": 46.84,
-   "pl_pct": -26.43,
-   "contrib_pp": -0.32,
+   "last_px": 48.63,
+   "pl_pct": -23.58,
+   "contrib_pp": -0.28,
    "weight_target_pct": 1.2,
-   "weight_now_pct": 0.76
+   "weight_now_pct": 0.79
   },
   {
    "name": "Symbotic",
@@ -1084,11 +1084,11 @@
    "ccy": "USD",
    "shares": 236.92,
    "cost_px": 59.5,
-   "last_px": 36.55,
-   "pl_pct": -33.62,
-   "contrib_pp": -0.4,
+   "last_px": 35.59,
+   "pl_pct": -35.33,
+   "contrib_pp": -0.42,
    "weight_target_pct": 1.2,
-   "weight_now_pct": 0.68
+   "weight_now_pct": 0.67
   },
   {
    "name": "Vale S.A.",
@@ -1098,11 +1098,11 @@
    "ccy": "USD",
    "shares": 1081.87,
    "cost_px": 13.03,
-   "last_px": 10.21,
-   "pl_pct": -15.33,
+   "last_px": 10.26,
+   "pl_pct": -14.87,
    "contrib_pp": -0.18,
    "weight_target_pct": 1.2,
-   "weight_now_pct": 0.87
+   "weight_now_pct": 0.88
   },
   {
    "name": "Coherent Corp.",
@@ -1112,11 +1112,11 @@
    "ccy": "USD",
    "shares": 66.83,
    "cost_px": 184.57,
-   "last_px": 230.5,
-   "pl_pct": 34.95,
-   "contrib_pp": 0.37,
+   "last_px": 240.76,
+   "pl_pct": 41.02,
+   "contrib_pp": 0.43,
    "weight_target_pct": 1.05,
-   "weight_now_pct": 1.21
+   "weight_now_pct": 1.27
   },
   {
    "name": "Hon Hai (Foxconn)",
@@ -1126,11 +1126,11 @@
    "ccy": "TWD",
    "shares": 1671.83,
    "cost_px": 230.5,
-   "last_px": 217.0,
-   "pl_pct": -3.55,
+   "last_px": 215.5,
+   "pl_pct": -4.19,
    "contrib_pp": -0.04,
    "weight_target_pct": 1.05,
-   "weight_now_pct": 0.87
+   "weight_now_pct": 0.86
   },
   {
    "name": "Astera Labs",
@@ -1140,11 +1140,11 @@
    "ccy": "USD",
    "shares": 70.61,
    "cost_px": 166.36,
-   "last_px": 181.2,
-   "pl_pct": 17.7,
-   "contrib_pp": 0.18,
+   "last_px": 192.18,
+   "pl_pct": 24.89,
+   "contrib_pp": 0.25,
    "weight_target_pct": 1.0,
-   "weight_now_pct": 1.01
+   "weight_now_pct": 1.07
   }
  ],
  "disclaimer": "EgononAI è un'iniziativa di ricerca di EGONON SA (www.egonon.ch), gestore patrimoniale autorizzato FINMA dal 12.04.2022. Portafogli modello a solo scopo di ricerca: nessuna consulenza finanziaria personalizzata, nessuna offerta né sollecitazione all'investimento; contenuti non destinati a soggetti per i quali la loro fruizione sarebbe contraria a norme locali (incluso il pubblico retail in Italia/UE). EGONON SA e persone collegate possono detenere gli strumenti citati. Le performance passate non sono indicative di quelle future; simulazioni sempre etichettate. Metodologia dichiarata; dati di mercato EOD (fonte pubblica), valori lordi.",

@@ -27,10 +27,10 @@
    "ccy": "CHF",
    "shares": 6695.2331,
    "cost_px": 3.73,
-   "last_px": 3.65,
-   "pl_pct": -2.13,
+   "last_px": 3.59,
+   "pl_pct": -3.79,
    "weight_target_pct": 25.0,
-   "weight_now_pct": 25.39
+   "weight_now_pct": 25.24
   },
   {
    "name": "iShares Edge MSCI World Momentum",
@@ -40,10 +40,10 @@
    "ccy": "USD",
    "shares": 262.7952,
    "cost_px": 116.84,
-   "last_px": 101.2,
-   "pl_pct": -8.67,
+   "last_px": 99.35,
+   "pl_pct": -9.57,
    "weight_target_pct": 25.0,
-   "weight_now_pct": 23.7
+   "weight_now_pct": 23.72
   },
   {
    "name": "iShares Core MSCI EM IMI",
@@ -53,10 +53,10 @@
    "ccy": "USD",
    "shares": 468.689,
    "cost_px": 52.41,
-   "last_px": 48.33,
-   "pl_pct": -2.77,
+   "last_px": 47.35,
+   "pl_pct": -3.93,
    "weight_target_pct": 20.0,
-   "weight_now_pct": 20.18
+   "weight_now_pct": 20.16
   },
   {
    "name": "ZKB Gold ETF AA (CHF)",
@@ -66,10 +66,10 @@
    "ccy": "CHF",
    "shares": 20.4374,
    "cost_px": 978.6,
-   "last_px": 957.3,
-   "pl_pct": -2.18,
+   "last_px": 954.5,
+   "pl_pct": -2.46,
    "weight_target_pct": 20.0,
-   "weight_now_pct": 20.31
+   "weight_now_pct": 20.47
   },
   {
    "name": "SPDR MSCI ACWI IMI",
@@ -79,10 +79,10 @@
    "ccy": "USD",
    "shares": 478.8675,
    "cost_px": 12.82,
-   "last_px": 12.53,
-   "pl_pct": 2.99,
+   "last_px": 12.29,
+   "pl_pct": 1.94,
    "weight_target_pct": 5.0,
-   "weight_now_pct": 5.34
+   "weight_now_pct": 5.35
   },
   {
    "name": "iShares Edge MSCI EM Value Factor",
@@ -92,26 +92,26 @@
    "ccy": "USD",
    "shares": 64.8469,
    "cost_px": 94.7,
-   "last_px": 87.86,
-   "pl_pct": -2.17,
+   "last_px": 85.83,
+   "pl_pct": -3.61,
    "weight_target_pct": 5.0,
-   "weight_now_pct": 5.08
+   "weight_now_pct": 5.06
   }
  ],
  "metrics": {
-  "perf_total_pct": -3.65,
-  "vol_ann_pct": 20.22,
-  "sharpe": -0.36,
+  "perf_total_pct": -4.7,
+  "vol_ann_pct": 20.15,
+  "sharpe": -0.5,
   "max_dd_pct": -17.29,
-  "var95_1w_pct": 4.69,
-  "nav_last": 96352.0
+  "var95_1w_pct": 4.67,
+  "nav_last": 95298.0
  },
  "monthly_pct": {
   "2026-08": 4.71,
   "2026-09": 1.92,
   "2026-10": -7.0,
   "2026-11": -3.9,
-  "2026-12": 2.63
+  "2026-12": 1.51
  },
  "nav_weekly": [
   [
@@ -196,26 +196,26 @@
   ],
   [
    "2026-12-11",
-   96352.0
+   95298.0
   ]
  ],
- "asof": "2026-12-09",
+ "asof": "2026-12-10",
  "construction_date": "2026-07-22",
  "backtest_2026": {
   "label": "Simulazione 2026 (backtest, dati reali)",
   "quant": {
    "stats": {
-    "cagr_pct": 2.96,
-    "sortino": 0.24,
-    "calmar": 0.16,
+    "cagr_pct": 1.74,
+    "sortino": 0.18,
+    "calmar": 0.1,
     "months_n": 12,
     "months_positive_pct": 58.0,
     "best_month_pct": 9.06,
     "worst_month_pct": -7.47,
     "var95_1m_hist_pct": 7.43,
     "cvar95_1m_hist_pct": 7.47,
-    "skew_monthly": -0.17,
-    "kurtosis_monthly": -0.97,
+    "skew_monthly": -0.12,
+    "kurtosis_monthly": -0.91,
     "rolling12_median_pct": null,
     "rolling12_min_pct": null,
     "rolling12_max_pct": null,
@@ -420,7 +420,7 @@
     ],
     [
      "2026-12-11",
-     -9.92
+     -10.92
     ]
    ],
    "max_dd_date": "2026-11-25",
@@ -437,8 +437,8 @@
      "m09": 2.27,
      "m10": -7.39,
      "m11": -4.03,
-     "m12": 2.6,
-     "tot": 2.78
+     "m12": 1.46,
+     "tot": 1.64
     }
    },
    "correlations": {
@@ -502,12 +502,12 @@
     ]
    }
   },
-  "note": "Simulazione retrospettiva 01/01/2026→2026-12-09 con i pesi correnti e dati di mercato reali. NON è un track record: portafoglio costruito il 2026-07-22.",
+  "note": "Simulazione retrospettiva 01/01/2026→2026-12-10 con i pesi correnti e dati di mercato reali. NON è un track record: portafoglio costruito il 2026-07-22.",
   "metrics": {
-   "perf_total_pct": 2.78,
-   "vol_ann_pct": 20.24,
+   "perf_total_pct": 1.64,
+   "vol_ann_pct": 20.21,
    "max_dd_pct": -17.99,
-   "sharpe": 0.24
+   "sharpe": 0.18
   },
   "monthly_pct": {
    "2026-01": 3.42,
@@ -521,7 +521,7 @@
    "2026-09": 2.27,
    "2026-10": -7.39,
    "2026-11": -4.03,
-   "2026-12": 2.6
+   "2026-12": 1.46
   },
   "nav_weekly": [
    [
@@ -722,7 +722,7 @@
    ],
    [
     "2026-12-11",
-    102781.0
+    101637.0
    ]
   ]
  },
