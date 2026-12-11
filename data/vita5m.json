@@ -27,10 +27,10 @@
    "ccy": "CHF",
    "shares": 6695.2331,
    "cost_px": 3.73,
-   "last_px": 3.59,
-   "pl_pct": -3.79,
+   "last_px": 3.58,
+   "pl_pct": -4.12,
    "weight_target_pct": 25.0,
-   "weight_now_pct": 25.24
+   "weight_now_pct": 25.38
   },
   {
    "name": "iShares Edge MSCI World Momentum",
@@ -40,10 +40,10 @@
    "ccy": "USD",
    "shares": 262.7952,
    "cost_px": 116.84,
-   "last_px": 99.35,
-   "pl_pct": -9.57,
+   "last_px": 97.45,
+   "pl_pct": -11.65,
    "weight_target_pct": 25.0,
-   "weight_now_pct": 23.72
+   "weight_now_pct": 23.39
   },
   {
    "name": "iShares Core MSCI EM IMI",
@@ -53,10 +53,10 @@
    "ccy": "USD",
    "shares": 468.689,
    "cost_px": 52.41,
-   "last_px": 47.35,
-   "pl_pct": -3.93,
+   "last_px": 47.4,
+   "pl_pct": -4.19,
    "weight_target_pct": 20.0,
-   "weight_now_pct": 20.16
+   "weight_now_pct": 20.29
   },
   {
    "name": "ZKB Gold ETF AA (CHF)",
@@ -66,10 +66,10 @@
    "ccy": "CHF",
    "shares": 20.4374,
    "cost_px": 978.6,
-   "last_px": 954.5,
-   "pl_pct": -2.46,
+   "last_px": 947.0,
+   "pl_pct": -3.23,
    "weight_target_pct": 20.0,
-   "weight_now_pct": 20.47
+   "weight_now_pct": 20.49
   },
   {
    "name": "SPDR MSCI ACWI IMI",
@@ -79,10 +79,10 @@
    "ccy": "USD",
    "shares": 478.8675,
    "cost_px": 12.82,
-   "last_px": 12.29,
-   "pl_pct": 1.94,
+   "last_px": 12.26,
+   "pl_pct": 1.27,
    "weight_target_pct": 5.0,
-   "weight_now_pct": 5.35
+   "weight_now_pct": 5.36
   },
   {
    "name": "iShares Edge MSCI EM Value Factor",
@@ -93,25 +93,25 @@
    "shares": 64.8469,
    "cost_px": 94.7,
    "last_px": 85.83,
-   "pl_pct": -3.61,
+   "pl_pct": -3.99,
    "weight_target_pct": 5.0,
-   "weight_now_pct": 5.06
+   "weight_now_pct": 5.08
   }
  ],
  "metrics": {
-  "perf_total_pct": -4.7,
-  "vol_ann_pct": 20.15,
-  "sharpe": -0.5,
+  "perf_total_pct": -5.56,
+  "vol_ann_pct": 20.17,
+  "sharpe": -0.6,
   "max_dd_pct": -17.29,
   "var95_1w_pct": 4.67,
-  "nav_last": 95298.0
+  "nav_last": 94437.0
  },
  "monthly_pct": {
   "2026-08": 4.71,
   "2026-09": 1.92,
   "2026-10": -7.0,
   "2026-11": -3.9,
-  "2026-12": 1.51
+  "2026-12": 0.59
  },
  "nav_weekly": [
   [
@@ -196,26 +196,26 @@
   ],
   [
    "2026-12-11",
-   95298.0
+   94437.0
   ]
  ],
- "asof": "2026-12-10",
+ "asof": "2026-12-11",
  "construction_date": "2026-07-22",
  "backtest_2026": {
   "label": "Simulazione 2026 (backtest, dati reali)",
   "quant": {
    "stats": {
-    "cagr_pct": 1.74,
-    "sortino": 0.18,
-    "calmar": 0.1,
+    "cagr_pct": 0.71,
+    "sortino": 0.13,
+    "calmar": 0.04,
     "months_n": 12,
     "months_positive_pct": 58.0,
     "best_month_pct": 9.06,
     "worst_month_pct": -7.47,
     "var95_1m_hist_pct": 7.43,
     "cvar95_1m_hist_pct": 7.47,
-    "skew_monthly": -0.12,
-    "kurtosis_monthly": -0.91,
+    "skew_monthly": -0.06,
+    "kurtosis_monthly": -0.89,
     "rolling12_median_pct": null,
     "rolling12_min_pct": null,
     "rolling12_max_pct": null,
@@ -420,7 +420,7 @@
     ],
     [
      "2026-12-11",
-     -10.92
+     -11.77
     ]
    ],
    "max_dd_date": "2026-11-25",
@@ -437,8 +437,8 @@
      "m09": 2.27,
      "m10": -7.39,
      "m11": -4.03,
-     "m12": 1.46,
-     "tot": 1.64
+     "m12": 0.5,
+     "tot": 0.67
     }
    },
    "correlations": {
@@ -464,50 +464,50 @@
       1.0,
       0.83,
       0.4,
-      0.14,
+      0.15,
       0.81
      ],
      [
       0.77,
       0.83,
       1.0,
-      0.45,
+      0.44,
       0.16,
       0.95
      ],
      [
       0.44,
       0.4,
-      0.45,
+      0.44,
       1.0,
       -0.05,
       0.41
      ],
      [
       0.18,
-      0.14,
+      0.15,
       0.16,
       -0.05,
       1.0,
-      0.12
+      0.13
      ],
      [
       0.71,
       0.81,
       0.95,
       0.41,
-      0.12,
+      0.13,
       1.0
      ]
     ]
    }
   },
-  "note": "Simulazione retrospettiva 01/01/2026→2026-12-10 con i pesi correnti e dati di mercato reali. NON è un track record: portafoglio costruito il 2026-07-22.",
+  "note": "Simulazione retrospettiva 01/01/2026→2026-12-11 con i pesi correnti e dati di mercato reali. NON è un track record: portafoglio costruito il 2026-07-22.",
   "metrics": {
-   "perf_total_pct": 1.64,
-   "vol_ann_pct": 20.21,
+   "perf_total_pct": 0.67,
+   "vol_ann_pct": 20.23,
    "max_dd_pct": -17.99,
-   "sharpe": 0.18
+   "sharpe": 0.14
   },
   "monthly_pct": {
    "2026-01": 3.42,
@@ -521,7 +521,7 @@
    "2026-09": 2.27,
    "2026-10": -7.39,
    "2026-11": -4.03,
-   "2026-12": 1.46
+   "2026-12": 0.5
   },
   "nav_weekly": [
    [
@@ -722,7 +722,7 @@
    ],
    [
     "2026-12-11",
-    101637.0
+    100673.0
    ]
   ]
  },
