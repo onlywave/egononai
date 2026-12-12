@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-11T22:24:08+00:00",
+ "generated": "2026-12-12T21:02:04+00:00",
  "portfolios": [
   {
    "portfolio": "wolf43",
    "label": "WOLF 43 — World to Come",
    "base_currency": "EUR",
    "status": "live",
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "metrics": {
-    "perf_total_pct": 14.46,
-    "vol_ann_pct": 27.61,
-    "sharpe": 0.64,
+    "perf_total_pct": 13.77,
+    "vol_ann_pct": 27.56,
+    "sharpe": 0.62,
     "max_dd_pct": -27.47,
-    "var95_1w_pct": 6.4,
-    "nav_last": 1144645.0
+    "var95_1w_pct": 6.39,
+    "nav_last": 1137673.0
    },
    "risk_level": "medio-alto",
    "etf_only": false,
@@ -57,12 +57,12 @@
    "status": "live",
    "asof": "2026-12-11",
    "metrics": {
-    "perf_total_pct": -1.42,
+    "perf_total_pct": -1.31,
     "vol_ann_pct": 11.09,
-    "sharpe": -0.26,
+    "sharpe": -0.24,
     "max_dd_pct": -6.25,
     "var95_1w_pct": 2.57,
-    "nav_last": 98585.0
+    "nav_last": 98686.0
    },
    "risk_level": "medio",
    "etf_only": false,
@@ -78,7 +78,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 13.19
+    "perf_total_pct": 13.3
    }
   },
   {
@@ -88,12 +88,12 @@
    "status": "live",
    "asof": "2026-12-11",
    "metrics": {
-    "perf_total_pct": -6.36,
-    "vol_ann_pct": 21.49,
-    "sharpe": -0.65,
+    "perf_total_pct": -6.45,
+    "vol_ann_pct": 21.51,
+    "sharpe": -0.66,
     "max_dd_pct": -14.62,
     "var95_1w_pct": 4.98,
-    "nav_last": 93643.0
+    "nav_last": 93555.0
    },
    "risk_level": "alto",
    "etf_only": false,
@@ -109,7 +109,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 15.07
+    "perf_total_pct": 14.96
    }
   },
   {
@@ -119,12 +119,12 @@
    "status": "live",
    "asof": "2026-12-11",
    "metrics": {
-    "perf_total_pct": -1.87,
+    "perf_total_pct": -2.06,
     "vol_ann_pct": 9.84,
-    "sharpe": -0.43,
+    "sharpe": -0.47,
     "max_dd_pct": -8.76,
     "var95_1w_pct": 2.28,
-    "nav_last": 98128.0
+    "nav_last": 97939.0
    },
    "risk_level": "istituzionale",
    "etf_only": false,
@@ -140,7 +140,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 0.47
+    "perf_total_pct": 0.34
    }
   },
   {
@@ -150,12 +150,12 @@
    "status": "live",
    "asof": "2026-12-11",
    "metrics": {
-    "perf_total_pct": -5.56,
+    "perf_total_pct": -5.41,
     "vol_ann_pct": 20.17,
-    "sharpe": -0.6,
+    "sharpe": -0.58,
     "max_dd_pct": -17.29,
     "var95_1w_pct": 4.67,
-    "nav_last": 94437.0
+    "nav_last": 94588.0
    },
    "risk_level": "multipolare",
    "etf_only": true,
@@ -171,7 +171,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 0.67
+    "perf_total_pct": 0.84
    }
   }
  ],
