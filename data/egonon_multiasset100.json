@@ -27,10 +27,10 @@
    "ccy": "CHF",
    "shares": 214.1845,
    "cost_px": 91.79,
-   "last_px": 88.18,
-   "pl_pct": -3.93,
+   "last_px": 88.0,
+   "pl_pct": -4.13,
    "weight_target_pct": 19.66,
-   "weight_now_pct": 19.27
+   "weight_now_pct": 19.24
   },
   {
    "name": "iShares Global Agg CHF-hedged",
@@ -40,10 +40,10 @@
    "ccy": "CHF",
    "shares": 3677.6246,
    "cost_px": 4.46,
-   "last_px": 4.44,
-   "pl_pct": -0.52,
+   "last_px": 4.43,
+   "pl_pct": -0.63,
    "weight_target_pct": 16.4,
-   "weight_now_pct": 16.65
+   "weight_now_pct": 16.64
   },
   {
    "name": "ZKB Gold ETF",
@@ -53,10 +53,10 @@
    "ccy": "CHF",
    "shares": 14.9704,
    "cost_px": 978.6,
-   "last_px": 936.5,
-   "pl_pct": -4.3,
+   "last_px": 944.3,
+   "pl_pct": -3.51,
    "weight_target_pct": 14.65,
-   "weight_now_pct": 14.3
+   "weight_now_pct": 14.43
   },
   {
    "name": "iShares Core CHF Corp",
@@ -66,8 +66,8 @@
    "ccy": "CHF",
    "shares": 105.9525,
    "cost_px": 95.89,
-   "last_px": 96.68,
-   "pl_pct": 0.82,
+   "last_px": 96.65,
+   "pl_pct": 0.79,
    "weight_target_pct": 10.16,
    "weight_now_pct": 10.45
   },
@@ -79,10 +79,10 @@
    "ccy": "CHF",
    "shares": 132.7446,
    "cost_px": 72.92,
-   "last_px": 73.1,
-   "pl_pct": 0.24,
+   "last_px": 73.12,
+   "pl_pct": 0.27,
    "weight_target_pct": 9.68,
-   "weight_now_pct": 9.9
+   "weight_now_pct": 9.91
   },
   {
    "name": "iShares Core MSCI EM IMI",
@@ -92,10 +92,10 @@
    "ccy": "EUR",
    "shares": 209.8208,
    "cost_px": 46.17,
-   "last_px": 44.16,
-   "pl_pct": -4.32,
+   "last_px": 44.68,
+   "pl_pct": -3.12,
    "weight_target_pct": 9.0,
-   "weight_now_pct": 8.78
+   "weight_now_pct": 8.9
   },
   {
    "name": "Vanguard FTSE All-World",
@@ -105,10 +105,10 @@
    "ccy": "EUR",
    "shares": 56.6606,
    "cost_px": 163.36,
-   "last_px": 166.64,
-   "pl_pct": 2.04,
+   "last_px": 166.46,
+   "pl_pct": 2.0,
    "weight_target_pct": 8.6,
-   "weight_now_pct": 8.95
+   "weight_now_pct": 8.96
   },
   {
    "name": "iShares Core SPI",
@@ -118,10 +118,10 @@
    "ccy": "CHF",
    "shares": 29.5264,
    "cost_px": 169.34,
-   "last_px": 176.2,
-   "pl_pct": 4.05,
+   "last_px": 175.38,
+   "pl_pct": 3.57,
    "weight_target_pct": 5.0,
-   "weight_now_pct": 5.31
+   "weight_now_pct": 5.29
   },
   {
    "name": "iShares Swiss Gov 0-3",
@@ -131,8 +131,8 @@
    "ccy": "CHF",
    "shares": 34.7928,
    "cost_px": 102.32,
-   "last_px": 103.19,
-   "pl_pct": 0.85,
+   "last_px": 103.08,
+   "pl_pct": 0.74,
    "weight_target_pct": 3.56,
    "weight_now_pct": 3.66
   },
@@ -144,10 +144,10 @@
    "ccy": "CHF",
    "shares": 146.7662,
    "cost_px": 16.08,
-   "last_px": 12.65,
-   "pl_pct": -21.32,
+   "last_px": 11.78,
+   "pl_pct": -26.75,
    "weight_target_pct": 2.36,
-   "weight_now_pct": 1.89
+   "weight_now_pct": 1.76
   },
   {
    "name": "21Shares Ethereum ETP",
@@ -157,26 +157,26 @@
    "ccy": "CHF",
    "shares": 58.6735,
    "cost_px": 15.68,
-   "last_px": 13.71,
-   "pl_pct": -12.55,
+   "last_px": 12.45,
+   "pl_pct": -20.63,
    "weight_target_pct": 0.92,
-   "weight_now_pct": 0.82
+   "weight_now_pct": 0.75
   }
  ],
  "metrics": {
-  "perf_total_pct": -1.98,
+  "perf_total_pct": -2.05,
   "vol_ann_pct": 9.87,
-  "sharpe": -0.43,
+  "sharpe": -0.44,
   "max_dd_pct": -8.76,
   "var95_1w_pct": 2.29,
-  "nav_last": 98020.0
+  "nav_last": 97953.0
  },
  "monthly_pct": {
   "2026-08": 3.54,
   "2026-09": -0.28,
   "2026-10": -2.51,
   "2026-11": -2.32,
-  "2026-12": -0.06
+  "2026-12": -0.13
  },
  "nav_weekly": [
   [
@@ -265,7 +265,7 @@
   ],
   [
    "2026-12-18",
-   98020.0
+   97953.0
   ]
  ],
  "asof": "2026-12-18",
@@ -274,7 +274,7 @@
   "label": "Simulazione 2026 (backtest, dati reali)",
   "quant": {
    "stats": {
-    "cagr_pct": 0.4,
+    "cagr_pct": 0.41,
     "sortino": 0.09,
     "calmar": 0.05,
     "months_n": 12,
@@ -283,7 +283,7 @@
     "worst_month_pct": -4.8,
     "var95_1m_hist_pct": 3.52,
     "cvar95_1m_hist_pct": 4.8,
-    "skew_monthly": -0.27,
+    "skew_monthly": -0.28,
     "kurtosis_monthly": -0.47,
     "rolling12_median_pct": null,
     "rolling12_min_pct": null,
@@ -493,7 +493,7 @@
     ],
     [
      "2026-12-18",
-     -5.7
+     -5.69
     ]
    ],
    "max_dd_date": "2026-11-25",
@@ -510,7 +510,7 @@
      "m09": -0.28,
      "m10": -2.47,
      "m11": -2.07,
-     "m12": -0.01,
+     "m12": -0.0,
      "tot": 0.39
     }
    },
@@ -545,19 +545,19 @@
      [
       0.29,
       1.0,
-      0.16,
+      0.17,
       0.35,
       0.41,
       0.2,
       0.22,
       0.44,
       0.55,
-      0.03,
+      0.02,
       0.03
      ],
      [
       0.44,
-      0.16,
+      0.17,
       1.0,
       0.1,
       -0.03,
@@ -565,8 +565,8 @@
       0.41,
       0.24,
       0.06,
-      0.26,
-      0.31
+      0.27,
+      0.32
      ],
      [
       0.13,
@@ -602,10 +602,10 @@
       0.06,
       1.0,
       0.87,
-      0.39,
+      0.4,
       0.16,
-      0.32,
-      0.38
+      0.33,
+      0.39
      ],
      [
       0.89,
@@ -618,7 +618,7 @@
       0.54,
       0.12,
       0.35,
-      0.36
+      0.37
      ],
      [
       0.6,
@@ -626,7 +626,7 @@
       0.24,
       0.23,
       0.17,
-      0.39,
+      0.4,
       0.54,
       1.0,
       0.23,
@@ -644,32 +644,32 @@
       0.23,
       1.0,
       0.05,
-      0.07
+      0.06
      ],
      [
       0.38,
-      0.03,
-      0.26,
+      0.02,
+      0.27,
       -0.03,
       -0.02,
-      0.32,
+      0.33,
       0.35,
       0.15,
       0.05,
       1.0,
-      0.71
+      0.7
      ],
      [
       0.43,
       0.03,
-      0.31,
+      0.32,
       0.01,
       -0.05,
-      0.38,
-      0.36,
+      0.39,
+      0.37,
       0.15,
-      0.07,
-      0.71,
+      0.06,
+      0.7,
       1.0
      ]
     ]
@@ -694,7 +694,7 @@
    "2026-09": -0.28,
    "2026-10": -2.47,
    "2026-11": -2.07,
-   "2026-12": -0.01
+   "2026-12": -0.0
   },
   "nav_weekly": [
    [
@@ -899,7 +899,7 @@
    ],
    [
     "2026-12-18",
-    100385.0
+    100392.0
    ]
   ]
  },
