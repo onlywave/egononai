@@ -27,10 +27,10 @@
    "ccy": "JPY",
    "shares": 54.8375,
    "cost_px": 24115.0,
-   "last_px": 23285.0,
-   "pl_pct": 3.72,
+   "last_px": 23720.0,
+   "pl_pct": 6.0,
    "weight_target_pct": 7.1,
-   "weight_now_pct": 7.37
+   "weight_now_pct": 7.47
   },
   {
    "name": "Kurita Water Industries",
@@ -40,8 +40,8 @@
    "ccy": "JPY",
    "shares": 106.0721,
    "cost_px": 9043.0,
-   "last_px": 5866.0,
-   "pl_pct": -30.32,
+   "last_px": 5891.0,
+   "pl_pct": -29.8,
    "weight_target_pct": 5.15,
    "weight_now_pct": 3.59
   },
@@ -53,10 +53,10 @@
    "ccy": "CHF",
    "shares": 93.2062,
    "cost_px": 79.86,
-   "last_px": 69.2,
-   "pl_pct": -13.44,
+   "last_px": 68.66,
+   "pl_pct": -13.63,
    "weight_target_pct": 8.01,
-   "weight_now_pct": 6.94
+   "weight_now_pct": 6.87
   },
   {
    "name": "Air Liquide",
@@ -66,10 +66,10 @@
    "ccy": "EUR",
    "shares": 59.2892,
    "cost_px": 175.58,
-   "last_px": 182.18,
-   "pl_pct": 3.76,
+   "last_px": 184.24,
+   "pl_pct": 4.93,
    "weight_target_pct": 10.41,
-   "weight_now_pct": 10.8
+   "weight_now_pct": 10.85
   },
   {
    "name": "American Tower",
@@ -79,8 +79,8 @@
    "ccy": "USD",
    "shares": 71.527,
    "cost_px": 164.65,
-   "last_px": 198.26,
-   "pl_pct": 28.06,
+   "last_px": 199.07,
+   "pl_pct": 29.02,
    "weight_target_pct": 10.32,
    "weight_now_pct": 13.22
   },
@@ -92,10 +92,10 @@
    "ccy": "USD",
    "shares": 13.9168,
    "cost_px": 330.46,
-   "last_px": 324.33,
-   "pl_pct": 4.37,
+   "last_px": 322.41,
+   "pl_pct": 4.11,
    "weight_target_pct": 4.03,
-   "weight_now_pct": 4.21
+   "weight_now_pct": 4.17
   },
   {
    "name": "Iberdrola",
@@ -105,8 +105,8 @@
    "ccy": "EUR",
    "shares": 494.302,
    "cost_px": 21.06,
-   "last_px": 23.48,
-   "pl_pct": 11.49,
+   "last_px": 23.64,
+   "pl_pct": 12.25,
    "weight_target_pct": 10.41,
    "weight_now_pct": 11.61
   },
@@ -118,10 +118,10 @@
    "ccy": "USD",
    "shares": 23.4627,
    "cost_px": 506.32,
-   "last_px": 494.15,
-   "pl_pct": 3.79,
+   "last_px": 500.5,
+   "pl_pct": 5.48,
    "weight_target_pct": 10.41,
-   "weight_now_pct": 10.81
+   "weight_now_pct": 10.91
   },
   {
    "name": "Prysmian S.p.A.",
@@ -131,10 +131,10 @@
    "ccy": "EUR",
    "shares": 46.4711,
    "cost_px": 126.1,
-   "last_px": 104.45,
-   "pl_pct": -17.17,
+   "last_px": 102.8,
+   "pl_pct": -18.48,
    "weight_target_pct": 5.86,
-   "weight_now_pct": 4.86
+   "weight_now_pct": 4.74
   },
   {
    "name": "Schneider Electric",
@@ -144,10 +144,10 @@
    "ccy": "EUR",
    "shares": 21.8161,
    "cost_px": 265.4,
-   "last_px": 230.8,
-   "pl_pct": -13.04,
+   "last_px": 230.4,
+   "pl_pct": -13.19,
    "weight_target_pct": 5.79,
-   "weight_now_pct": 5.04
+   "weight_now_pct": 4.99
   },
   {
    "name": "Xylem",
@@ -157,26 +157,26 @@
    "ccy": "USD",
    "shares": 90.3214,
    "cost_px": 116.87,
-   "last_px": 94.58,
-   "pl_pct": -13.94,
+   "last_px": 96.11,
+   "pl_pct": -12.24,
    "weight_target_pct": 9.25,
-   "weight_now_pct": 7.96
+   "weight_now_pct": 8.06
   }
  ],
  "metrics": {
-  "perf_total_pct": -0.03,
-  "vol_ann_pct": 11.26,
-  "sharpe": 0.05,
+  "perf_total_pct": 0.69,
+  "vol_ann_pct": 11.2,
+  "sharpe": 0.2,
   "max_dd_pct": -6.25,
-  "var95_1w_pct": 2.61,
-  "nav_last": 99975.0
+  "var95_1w_pct": 2.6,
+  "nav_last": 100686.0
  },
  "monthly_pct": {
   "2026-08": -1.78,
   "2026-09": -0.33,
   "2026-10": -0.14,
   "2026-11": 2.33,
-  "2026-12": 0.76
+  "2026-12": 1.48
  },
  "nav_weekly": [
   [
@@ -266,25 +266,29 @@
   [
    "2026-12-18",
    99975.0
+  ],
+  [
+   "2026-12-25",
+   100686.0
   ]
  ],
- "asof": "2026-12-18",
+ "asof": "2026-12-22",
  "construction_date": "2026-07-22",
  "backtest_2026": {
   "label": "Simulazione 2026 (backtest, dati reali)",
   "quant": {
    "stats": {
-    "cagr_pct": 15.35,
-    "sortino": 1.22,
-    "calmar": 1.49,
+    "cagr_pct": 15.95,
+    "sortino": 1.26,
+    "calmar": 1.54,
     "months_n": 12,
     "months_positive_pct": 58.0,
     "best_month_pct": 7.59,
     "worst_month_pct": -4.94,
     "var95_1m_hist_pct": 4.76,
     "cvar95_1m_hist_pct": 4.94,
-    "skew_monthly": -0.04,
-    "kurtosis_monthly": -0.6,
+    "skew_monthly": -0.09,
+    "kurtosis_monthly": -0.57,
     "rolling12_median_pct": null,
     "rolling12_min_pct": null,
     "rolling12_max_pct": null,
@@ -494,6 +498,10 @@
     [
      "2026-12-18",
      -5.9
+    ],
+    [
+     "2026-12-25",
+     -5.27
     ]
    ],
    "max_dd_date": "2026-09-14",
@@ -510,8 +518,8 @@
      "m09": -0.08,
      "m10": -0.73,
      "m11": 2.16,
-     "m12": 0.56,
-     "tot": 14.75
+     "m12": 1.23,
+     "tot": 15.52
     }
    },
    "correlations": {
@@ -536,9 +544,9 @@
       0.01,
       -0.07,
       0.02,
-      0.01,
+      0.02,
       0.11,
-      0.14,
+      0.13,
       0.05,
       -0.06
      ],
@@ -559,7 +567,7 @@
       0.09,
       0.26,
       1.0,
-      0.12,
+      0.11,
       -0.16,
       0.27,
       0.28,
@@ -571,7 +579,7 @@
      [
       0.01,
       0.04,
-      0.12,
+      0.11,
       1.0,
       0.11,
       -0.09,
@@ -608,7 +616,7 @@
       0.06
      ],
      [
-      0.01,
+      0.02,
       0.1,
       0.28,
       0.3,
@@ -616,7 +624,7 @@
       -0.01,
       1.0,
       0.18,
-      0.22,
+      0.21,
       0.23,
       0.08
      ],
@@ -631,16 +639,16 @@
       1.0,
       0.03,
       -0.02,
-      0.28
+      0.29
      ],
      [
-      0.14,
+      0.13,
       0.18,
       0.77,
       0.07,
       -0.23,
       0.35,
-      0.22,
+      0.21,
       0.03,
       1.0,
       0.72,
@@ -667,7 +675,7 @@
       0.15,
       0.06,
       0.08,
-      0.28,
+      0.29,
       0.11,
       0.05,
       1.0
@@ -675,12 +683,12 @@
     ]
    }
   },
-  "note": "Simulazione retrospettiva 01/01/2026→2026-12-18 con i pesi correnti e dati di mercato reali. NON è un track record: portafoglio costruito il 2026-07-22.",
+  "note": "Simulazione retrospettiva 01/01/2026→2026-12-22 con i pesi correnti e dati di mercato reali. NON è un track record: portafoglio costruito il 2026-07-22.",
   "metrics": {
-   "perf_total_pct": 14.75,
-   "vol_ann_pct": 11.98,
+   "perf_total_pct": 15.52,
+   "vol_ann_pct": 11.95,
    "max_dd_pct": -10.33,
-   "sharpe": 1.21
+   "sharpe": 1.26
   },
   "monthly_pct": {
    "2026-01": 3.39,
@@ -694,7 +702,7 @@
    "2026-09": -0.08,
    "2026-10": -0.73,
    "2026-11": 2.16,
-   "2026-12": 0.56
+   "2026-12": 1.23
   },
   "nav_weekly": [
    [
@@ -900,6 +908,10 @@
    [
     "2026-12-18",
     114753.0
+   ],
+   [
+    "2026-12-25",
+    115516.0
    ]
   ]
  },
