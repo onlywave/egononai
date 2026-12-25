@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-24T12:47:55+00:00",
+ "generated": "2026-12-25T12:37:03+00:00",
  "portfolios": [
   {
    "portfolio": "wolf43",
    "label": "WOLF 43 — World to Come",
    "base_currency": "EUR",
    "status": "live",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "metrics": {
-    "perf_total_pct": 19.05,
-    "vol_ann_pct": 27.6,
-    "sharpe": 0.77,
+    "perf_total_pct": 19.54,
+    "vol_ann_pct": 27.55,
+    "sharpe": 0.78,
     "max_dd_pct": -27.47,
-    "var95_1w_pct": 6.4,
-    "nav_last": 1190496.0
+    "var95_1w_pct": 6.38,
+    "nav_last": 1195392.0
    },
    "risk_level": "medio-alto",
    "etf_only": false,
@@ -55,14 +55,14 @@
    "label": "EgononAI Bilanciato — Quality Bottleneck",
    "base_currency": "EUR",
    "status": "live",
-   "asof": "2026-12-24",
+   "asof": "2026-12-25",
    "metrics": {
-    "perf_total_pct": 0.96,
-    "vol_ann_pct": 11.13,
-    "sharpe": 0.25,
+    "perf_total_pct": 1.25,
+    "vol_ann_pct": 11.12,
+    "sharpe": 0.31,
     "max_dd_pct": -6.25,
     "var95_1w_pct": 2.58,
-    "nav_last": 100958.0
+    "nav_last": 101249.0
    },
    "risk_level": "medio",
    "etf_only": false,
@@ -78,7 +78,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 15.88
+    "perf_total_pct": 16.15
    }
   },
   {
@@ -86,14 +86,14 @@
    "label": "EgononAI Dinamico — High Conviction",
    "base_currency": "USD",
    "status": "live",
-   "asof": "2026-12-24",
+   "asof": "2026-12-25",
    "metrics": {
-    "perf_total_pct": -1.84,
-    "vol_ann_pct": 21.27,
+    "perf_total_pct": -1.85,
+    "vol_ann_pct": 21.17,
     "sharpe": -0.09,
     "max_dd_pct": -14.62,
-    "var95_1w_pct": 4.93,
-    "nav_last": 98163.0
+    "var95_1w_pct": 4.91,
+    "nav_last": 98154.0
    },
    "risk_level": "alto",
    "etf_only": false,
@@ -109,7 +109,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 19.96
+    "perf_total_pct": 19.78
    }
   },
   {
@@ -150,12 +150,12 @@
    "status": "live",
    "asof": "2026-12-24",
    "metrics": {
-    "perf_total_pct": -4.52,
+    "perf_total_pct": -4.5,
     "vol_ann_pct": 20.0,
     "sharpe": -0.43,
     "max_dd_pct": -17.29,
     "var95_1w_pct": 4.63,
-    "nav_last": 95479.0
+    "nav_last": 95503.0
    },
    "risk_level": "multipolare",
    "etf_only": true,
@@ -171,7 +171,7 @@
     }
    },
    "backtest_2026": {
-    "perf_total_pct": 1.87
+    "perf_total_pct": 1.9
    }
   }
  ],
