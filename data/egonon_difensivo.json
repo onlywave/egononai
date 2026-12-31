@@ -27,8 +27,8 @@
    "ccy": "EUR",
    "shares": 68.2791,
    "cost_px": 114.53,
-   "last_px": 107.01,
-   "pl_pct": -6.57,
+   "last_px": 106.99,
+   "pl_pct": -6.58,
    "weight_target_pct": 7.82,
    "weight_now_pct": 7.3
   },
@@ -40,10 +40,10 @@
    "ccy": "EUR",
    "shares": 202.4409,
    "cost_px": 117.17,
-   "last_px": 117.65,
-   "pl_pct": 0.41,
+   "last_px": 117.71,
+   "pl_pct": 0.46,
    "weight_target_pct": 23.72,
-   "weight_now_pct": 23.79
+   "weight_now_pct": 23.8
   },
   {
    "name": "iShares Core Global Aggregate EUR-H",
@@ -53,8 +53,8 @@
    "ccy": "EUR",
    "shares": 5620.9499,
    "cost_px": 4.88,
-   "last_px": 4.89,
-   "pl_pct": 0.21,
+   "last_px": 4.88,
+   "pl_pct": 0.17,
    "weight_target_pct": 27.41,
    "weight_now_pct": 27.43
   },
@@ -66,8 +66,8 @@
    "ccy": "EUR",
    "shares": 182.2012,
    "cost_px": 106.81,
-   "last_px": 106.33,
-   "pl_pct": -0.44,
+   "last_px": 106.35,
+   "pl_pct": -0.43,
    "weight_target_pct": 19.46,
    "weight_now_pct": 19.35
   },
@@ -79,8 +79,8 @@
    "ccy": "EUR",
    "shares": 77.1394,
    "cost_px": 124.45,
-   "last_px": 133.37,
-   "pl_pct": 7.16,
+   "last_px": 133.38,
+   "pl_pct": 7.18,
    "weight_target_pct": 9.6,
    "weight_now_pct": 10.28
   },
@@ -92,8 +92,8 @@
    "ccy": "EUR",
    "shares": 151.8433,
    "cost_px": 46.17,
-   "last_px": 44.99,
-   "pl_pct": -2.56,
+   "last_px": 44.96,
+   "pl_pct": -2.61,
    "weight_target_pct": 7.01,
    "weight_now_pct": 6.82
   },
@@ -231,7 +231,7 @@
   "quant": {
    "stats": {
     "cagr_pct": 1.79,
-    "sortino": 0.34,
+    "sortino": 0.35,
     "calmar": 0.43,
     "months_n": 12,
     "months_positive_pct": 58.0,
@@ -512,7 +512,7 @@
       0.64,
       1.0,
       0.8,
-      0.21,
+      0.2,
       0.25,
       -0.03
      ],
@@ -528,7 +528,7 @@
      [
       0.37,
       0.31,
-      0.21,
+      0.2,
       0.26,
       1.0,
       0.79,
@@ -787,7 +787,7 @@
    ],
    [
     "2027-01-01",
-    101787.0
+    101791.0
    ]
   ]
  },
